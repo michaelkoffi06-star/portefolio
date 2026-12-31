@@ -1,1 +1,77 @@
 @import "tailwindcss";
+
+/* Chaque variable crée des classes Tailwind :
+   --color-accent donne bg-accent, text-accent, border-accent… */
+@theme {
+  /* Fonds */
+  --color-bg: #0c1018;
+  --color-surface: #121826;
+  --color-surface-2: #0f141f;
+  --color-surface-3: #161d2c;
+
+  /* Bordures */
+  --color-line: #1e2635;
+  --color-line-card: #222b3d;
+  --color-line-strong: #2c364a;
+
+  /* Textes */
+  --color-text: #e8eaed;
+  --color-soft: #c9cfda;
+  --color-muted: #a9b1c1;
+  --color-subtle: #7f889b;
+
+  /* Accent */
+  --color-accent: #f5892e;
+  --color-accent-soft: #f5892e22;
+
+  /* Carte de code */
+  --color-code-key: #c792ea;
+  --color-code-string: #a5e3b5;
+
+  /* Tailles des titres : elles s'adaptent à la largeur de l'écran */
+  --text-h1: clamp(48px, 7vw, 84px);
+  --text-h2: clamp(32px, 4vw, 44px);
+
+  /* Arrondis */
+  --radius-card: 14px;
+  --radius-panel: 18px;
+  --radius-feature: 22px;
+
+  /* Largeur maximale du contenu : classe max-w-page */
+  --container-page: 1120px;
+}
+
+/* "inline" : ces polices renvoient aux variables créées par Astro */
+@theme inline {
+  --font-display: var(--police-titre);
+  --font-sans: var(--police-texte);
+  --font-mono: var(--police-code);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    /* Évite que l'en-tête collant cache le titre visé par une ancre */
+    scroll-padding-top: 72px;
+  }
+
+  body {
+    @apply bg-bg font-sans text-[17px] leading-[1.6] text-text;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-display font-bold tracking-[-0.02em];
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-4 outline-accent;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
