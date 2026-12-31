@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Michaël Koffi — Portfolio (maquette Modèle A)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&amp;family=Instrument+Sans:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0;background:#0C1018}
+a{color:#E8EAED}a:hover{color:#FFFFFF}
+</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+</head>
+<body>
+<div style="min-height: 100vh; background: #0C1018; color: #E8EAED; font-family: 'Instrument Sans', system-ui, sans-serif; font-size: 17px; line-height: 1.6">
+
+<header style="position: sticky; top: 0; z-index: 10; background: rgba(12,16,24,0.88); backdrop-filter: blur(10px); border-bottom: 1px solid #1E2635">
+<nav style="max-width: 1120px; margin: 0 auto; padding: 0 24px; min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap">
+<a href="#accueil" style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 24px; text-decoration: none; color: #E8EAED">MK<span style="color: #F5892E">.</span></a>
+<div style="display: flex; align-items: center; gap: 28px; flex-wrap: wrap">
+<a href="#apropos" style="text-decoration: none; color: #A9B1C1; font-size: 15px">À propos</a>
+<a href="#competences" style="text-decoration: none; color: #A9B1C1; font-size: 15px">Compétences</a>
+<a href="#projets" style="text-decoration: none; color: #A9B1C1; font-size: 15px">Projets</a>
+<a href="#parcours" style="text-decoration: none; color: #A9B1C1; font-size: 15px">Parcours</a>
+<a href="#contact" style="text-decoration: none; color: #0C1018; background: #F5892E; font-weight: 600; font-size: 15px; padding: 10px 18px; border-radius: 999px">Me contacter</a>
+</div>
+</nav>
+</header>
+
+<section id="accueil" style="max-width: 1120px; margin: 0 auto; padding: 112px 24px 96px; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 56px; align-items: center">
+<div style="display: flex; flex-direction: column; gap: 24px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #F5892E">// Abidjan, Côte d'Ivoire</div>
+<h1 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(48px, 7vw, 84px); line-height: 1; letter-spacing: -0.03em">Michaël Koffi</h1>
+<p style="margin: 0; font-size: clamp(19px, 2.1vw, 23px); line-height: 1.45; color: #C9CFDA">Informatique · Coaching en anglais · EdTech · Entrepreneuriat</p>
+<p style="margin: 0; color: #A9B1C1; max-width: 540px">Diplômé en informatique, coach d'anglais et fondateur d'<span style="color: #FFFFFF; font-weight: 600">EduConnect (EdCo)</span>, je crée des solutions numériques qui rapprochent la technologie et l'éducation.</p>
+<div style="display: flex; gap: 14px; flex-wrap: wrap; padding-top: 8px">
+<a href="#projets" style="text-decoration: none; background: #F5892E; color: #0C1018; font-weight: 600; padding: 14px 26px; border-radius: 999px">Voir mes projets</a>
+<a href="#contact" style="text-decoration: none; color: #E8EAED; font-weight: 600; padding: 13px 25px; border-radius: 999px; border: 1px solid #364055">Me contacter</a>
+</div>
+</div>
+<div style="background: #121826; border: 1px solid #222B3D; border-radius: 18px; overflow: hidden; box-shadow: 0 30px 80px rgba(0,0,0,0.45)">
+<div style="display: flex; align-items: center; gap: 8px; padding: 14px 18px; border-bottom: 1px solid #222B3D">
+<span style="width: 11px; height: 11px; border-radius: 50%; background: #3A4458"></span>
+<span style="width: 11px; height: 11px; border-radius: 50%; background: #3A4458"></span>
+<span style="width: 11px; height: 11px; border-radius: 50%; background: #3A4458"></span>
+<span style="margin-left: 10px; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #7F889B">michael.ts</span>
+</div>
+<pre style="margin: 0; padding: 24px 26px 28px; font-family: 'JetBrains Mono', monospace; font-size: 15px; line-height: 1.85; color: #C9CFDA; white-space: pre-wrap"><span style="color: #C792EA">const</span> michael = {
+  rôles: [<span style="color: #A5E3B5">"Fondateur"</span>, <span style="color: #A5E3B5">"Développeur"</span>, <span style="color: #A5E3B5">"Coach d'anglais"</span>],
+  stack: [<span style="color: #A5E3B5">"TypeScript"</span>, <span style="color: #A5E3B5">"Tailwind"</span>, <span style="color: #A5E3B5">"AWS"</span>, <span style="color: #A5E3B5">"Docker"</span>],
+  études: <span style="color: #A5E3B5">"Master 1 Informatique — UFHB"</span>,
+  langues: { français: <span style="color: #A5E3B5">"courant"</span>, anglais: <span style="color: #A5E3B5">"B2+"</span> },
+  mission: <span style="color: #A5E3B5">"Innovation for Academic Success"</span>,
+};</pre>
+</div>
+</section>
+
+<section id="apropos" style="border-top: 1px solid #1E2635">
+<div style="max-width: 1120px; margin: 0 auto; padding: 96px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 56px">
+<div style="display: flex; flex-direction: column; gap: 20px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #F5892E">01 — À propos</div>
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: clamp(32px, 4vw, 44px); line-height: 1.1; letter-spacing: -0.02em">À la croisée de la technologie, de l'éducation et de l'entrepreneuriat.</h2>
+<p style="margin: 0; color: #A9B1C1">Diplômé en informatique, je poursuis un Master 1 à l'Université Félix Houphouët-Boigny (Université de Cocody). Formé aux réseaux, à la cybersécurité et aux télécommunications, j'aime utiliser la technologie pour résoudre des problèmes concrets.</p>
+<p style="margin: 0; color: #A9B1C1">J'enseigne aussi l'anglais à des enfants, des adolescents et des élèves du secondaire, en ligne comme en présentiel. Et j'ai fondé EduConnect (EdCo), qui met en relation élèves, parents et répétiteurs qualifiés.</p>
+<p style="margin: 0; color: #A9B1C1">Toujours en apprentissage, je crois au partage des connaissances et à l'innovation.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-content: center">
+<div style="background: #121826; border: 1px solid #222B3D; border-radius: 14px; padding: 22px">
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 20px">Master 1</div>
+<div style="color: #A9B1C1; font-size: 15px">Informatique · UFHB · en cours</div>
+</div>
+<div style="background: #121826; border: 1px solid #222B3D; border-radius: 14px; padding: 22px">
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 20px">Licence</div>
+<div style="color: #A9B1C1; font-size: 15px">Réseaux, Sécurité &amp; Télécoms</div>
+</div>
+<div style="background: #121826; border: 1px solid #222B3D; border-radius: 14px; padding: 22px">
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 20px">Anglais B2+</div>
+<div style="color: #A9B1C1; font-size: 15px">Coach · en ligne &amp; présentiel</div>
+</div>
+<div style="background: #121826; border: 1px solid #222B3D; border-radius: 14px; padding: 22px">
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 20px">Fondateur</div>
+<div style="color: #A9B1C1; font-size: 15px">EduConnect (EdCo)</div>
+</div>
+</div>
+</div>
+</section>
+
+<section id="competences" style="border-top: 1px solid #1E2635">
+<div style="max-width: 1120px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #F5892E">02 — Compétences</div>
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: clamp(32px, 4vw, 44px); line-height: 1.1; letter-spacing: -0.02em">Quatre domaines, une même rigueur.</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px">
+
+<div style="background: #121826; border: 1px solid #222B3D; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<div style="width: 48px; height: 48px; border-radius: 12px; background: #F5892E22; display: flex; align-items: center; justify-content: center; color: #F5892E">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+</div>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px">Développement web</h3>
+<p style="margin: 0; color: #A9B1C1; font-size: 15px">Interfaces modernes et responsives, bases du front-end au back-end.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; padding: 5px 11px; border-radius: 999px; border: 1px solid #2C364A; color: #C9CFDA">HTML &amp; CSS</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; padding: 5px 11px; border-radius: 999px; border: 1px solid #2C364A; color: #C9CFDA">Tailwind CSS</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; padding: 5px 11px; border-radius: 999px; border: 1px solid #2C364A; color: #C9CFDA">TypeScript</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; padding: 5px 11px; border-radius: 999px; border: 1px solid #2C364A; color: #C9CFDA">Front-end</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; padding: 5px 11px; border-radius: 999px; border: 1px solid #2C364A; color: #C9CFDA">Back-end</span>
+</div>
+</div>
+
+<div style="background: #121826; border: 1px solid #222B3D; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<div style="width: 48px; height: 48px; border-radius: 12px; background: #F5892E22; display: flex; align-items: center; justify-content: center; color: #F5892E">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+</div>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px">Réseaux &amp; cybersécurité</h3>
+<p style="margin: 0; color: #A9B1C1; font-size: 15px">Configurer, surveiller et sécuriser des réseaux informatiques.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; padding: 5px 11px; border-radius: 999px; border: 1px solid #2C364A; color: #C9CFDA">Configuration</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; padding: 5px 11px; border-radius: 999px; border: 1px solid #2C364A; color: #C9CFDA">Dépannage</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; padding: 5px 11px; border-radius: 999px; border: 1px solid #2C364A; color: #C9CFDA">Supervision</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; padding: 5px 11px; border-radius: 999px; border: 1px solid #2C364A; color: #C9CFDA">Cybersécurité</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; padding: 5px 11px; border-radius: 999px; border: 1px solid #2C364A; color: #C9CFDA">Simulation</span>
+</div>
+</div>
+
+<div style="background: #121826; border: 1px solid #222B3D; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<div style="width: 48px; height: 48px; border-radius: 12px; background: #F5892E22; display: flex; align-items: center; justify-content: center; color: #F5892E">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H8a6 6 0 1 1 5.7-7.9A4.5 4.5 0 1 1 17.5 19z"></path></svg>
+</div>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px">Systèmes &amp; cloud</h3>
+<p style="margin: 0; color: #A9B1C1; font-size: 15px">Administration de systèmes, virtualisation et services cloud.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; padding: 5px 11px; border-radius: 999px; border: 1px solid #2C364A; color: #C9CFDA">Linux (Ubuntu)</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; padding: 5px 11px; border-radius: 999px; border: 1px solid #2C364A; color: #C9CFDA">Windows</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; padding: 5px 11px; border-radius: 999px; border: 1px solid #2C364A; color: #C9CFDA">Virtualisation</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; padding: 5px 11px; border-radius: 999px; border: 1px solid #2C364A; color: #C9CFDA">AWS</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; padding: 5px 11px; border-radius: 999px; border: 1px solid #2C364A; color: #C9CFDA">Docker</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; padding: 5px 11px; border-radius: 999px; border: 1px solid #2C364A; color: #C9CFDA">Git</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; padding: 5px 11px; border-radius: 999px; border: 1px solid #2C364A; color: #C9CFDA">MySQL</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; padding: 5px 11px; border-radius: 999px; border: 1px solid #2C364A; color: #C9CFDA">Java &amp; Maven</span>
+</div>
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7F889B">AWS : S3, Lambda, API Gateway, DynamoDB</p>
+</div>
+
+<div style="background: #121826; border: 1px solid #222B3D; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<div style="width: 48px; height: 48px; border-radius: 12px; background: #F5892E22; display: flex; align-items: center; justify-content: center; color: #F5892E">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2z"></path><path d="M22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"></path></svg>
+</div>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px">Pédagogie</h3>
+<p style="margin: 0; color: #A9B1C1; font-size: 15px">Concevoir des cours vivants et suivre la progression de chaque apprenant.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; padding: 5px 11px; border-radius: 999px; border: 1px solid #2C364A; color: #C9CFDA">Anglais</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; padding: 5px 11px; border-radius: 999px; border: 1px solid #2C364A; color: #C9CFDA">Conception de cours</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; padding: 5px 11px; border-radius: 999px; border: 1px solid #2C364A; color: #C9CFDA">Prononciation</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; padding: 5px 11px; border-radius: 999px; border: 1px solid #2C364A; color: #C9CFDA">Expression orale</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; padding: 5px 11px; border-radius: 999px; border: 1px solid #2C364A; color: #C9CFDA">Contenus pédagogiques</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; padding: 5px 11px; border-radius: 999px; border: 1px solid #2C364A; color: #C9CFDA">Évaluation</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; padding: 5px 11px; border-radius: 999px; border: 1px solid #2C364A; color: #C9CFDA">Soutien en maths</span>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="projets" style="border-top: 1px solid #1E2635">
+<div style="max-width: 1120px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #F5892E">03 — Projets</div>
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: clamp(32px, 4vw, 44px); line-height: 1.1; letter-spacing: -0.02em">Ce que je construis.</h2>
+</div>
+<article style="background: #121826; border: 1px solid #222B3D; border-radius: 22px; overflow: hidden; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr))">
+<div style="padding: 40px; display: flex; flex-direction: column; gap: 18px">
+<span style="align-self: flex-start; font-family: 'JetBrains Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; padding: 6px 12px; border-radius: 999px; background: #F5892E22; color: #F5892E">Projet phare · En ligne</span>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 34px; letter-spacing: -0.02em">EduConnect (EdCo)</h3>
+<p style="margin: 0; color: #A9B1C1">Plateforme éducative qui met en relation élèves, parents et répétiteurs qualifiés, avec un accès à des ressources d'apprentissage. J'en suis le fondateur et le directeur.</p>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 15px; color: #C9CFDA">
+<div style="display: flex; gap: 10px"><span style="color: #F5892E">→</span><span>Mise en relation élèves, parents et répétiteurs</span></div>
+<div style="display: flex; gap: 10px"><span style="color: #F5892E">→</span><span>Pilotage du développement de la plateforme numérique</span></div>
+<div style="display: flex; gap: 10px"><span style="color: #F5892E">→</span><span>Conception de ressources pédagogiques</span></div>
+<div style="display: flex; gap: 10px"><span style="color: #F5892E">→</span><span>Un soutien scolaire de qualité, plus accessible</span></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; padding: 5px 11px; border-radius: 999px; border: 1px solid #2C364A; color: #C9CFDA">EdTech</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; padding: 5px 11px; border-radius: 999px; border: 1px solid #2C364A; color: #C9CFDA">TypeScript</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; padding: 5px 11px; border-radius: 999px; border: 1px solid #2C364A; color: #C9CFDA">Tailwind CSS</span>
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; padding: 5px 11px; border-radius: 999px; border: 1px solid #2C364A; color: #C9CFDA">Entrepreneuriat</span>
+</div>
+<a href="https://educonnect-ci.org" style="align-self: flex-start; text-decoration: none; color: #F5892E; font-weight: 600; padding: 10px 0">Voir le site ↗</a>
+</div>
+<div style="background: #0F141F; border-left: 1px solid #222B3D; padding: 40px; display: flex; align-items: center; justify-content: center; min-height: 340px">
+<div style="width: 100%; border-radius: 12px; border: 1px solid #2C364A; overflow: hidden; background: #161D2C">
+<div style="display: flex; align-items: center; gap: 6px; padding: 10px 14px; border-bottom: 1px solid #2C364A">
+<span style="width: 9px; height: 9px; border-radius: 50%; background: #3A4458"></span>
+<span style="width: 9px; height: 9px; border-radius: 50%; background: #3A4458"></span>
+<span style="width: 9px; height: 9px; border-radius: 50%; background: #3A4458"></span>
+<span style="margin-left: 8px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #7F889B">educonnect-ci.org</span>
+</div>
+<div style="height: 240px; display: flex; align-items: center; justify-content: center; color: #7F889B; font-family: 'JetBrains Mono', monospace; font-size: 14px">[Capture d'écran d'EduConnect]</div>
+</div>
+</div>
+</article>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
+<article style="background: #121826; border: 1px solid #222B3D; border-radius: 18px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: #F5892E">Édition pédagogique · A1 → B2</span>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 24px">Anglais technique pour l'informatique</h3>
+<p style="margin: 0; color: #A9B1C1; font-size: 15px">Deux manuels bilingues anglais-français pour aider les étudiants francophones en informatique à maîtriser le vocabulaire et la communication de leur domaine, jusqu'au niveau B2.</p>
+<div style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #C9CFDA">
+<div style="display: flex; gap: 10px"><span style="color: #F5892E">→</span><span>Réseaux, cybersécurité &amp; télécoms</span></div>
+<div style="display: flex; gap: 10px"><span style="color: #F5892E">→</span><span>Génie logiciel</span></div>
+</div>
+</article>
+<article style="background: #121826; border: 1px solid #222B3D; border-radius: 18px; padding: 30px; display: flex; flex-direction: column; gap: 14px">
+<span style="font-family: 'JetBrains Mono', monospace; font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: #F5892E">Formation · White Heart</span>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 24px">Programme d'anglais White Heart</h3>
+<p style="margin: 0; color: #A9B1C1; font-size: 15px">Un programme qui aide les étudiants à développer un anglais utile dans leur discipline, en combinant anglais général, vocabulaire technique et communication pratique.</p>
+<div style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; color: #C9CFDA">
+<div style="display: flex; gap: 10px"><span style="color: #F5892E">→</span><span>Leçons interactives et English Club</span></div>
+<div style="display: flex; gap: 10px"><span style="color: #F5892E">→</span><span>Contenus adaptés à chaque niveau</span></div>
+</div>
+</article>
+</div>
+</div>
+</section>
+
+<section id="parcours" style="border-top: 1px solid #1E2635">
+<div style="max-width: 1120px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #F5892E">04 — Parcours</div>
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: clamp(32px, 4vw, 44px); line-height: 1.1; letter-spacing: -0.02em">Expérience &amp; formation.</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 56px; align-items: start">
+
+<div style="display: flex; flex-direction: column; gap: 24px">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px">Expérience</h3>
+<div style="display: flex; flex-direction: column; border-left: 2px solid #222B3D; margin-left: 8px">
+<div style="position: relative; padding: 0 0 32px 32px">
+<span style="position: absolute; left: -8px; top: 6px; width: 14px; height: 14px; border-radius: 50%; background: #F5892E"></span>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #F5892E">EdTech &amp; entrepreneuriat</div>
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 20px">Fondateur &amp; directeur — EduConnect (EdCo)</div>
+<div style="color: #A9B1C1; font-size: 15px">Création et gestion de l'initiative, pilotage de la plateforme numérique, conception de ressources pédagogiques.</div>
+</div>
+<div style="position: relative; padding: 0 0 32px 32px">
+<span style="position: absolute; left: -8px; top: 6px; width: 14px; height: 14px; border-radius: 50%; background: #0C1018; border: 2px solid #F5892E; box-sizing: border-box"></span>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #A9B1C1">Bénévolat · depuis 2024</div>
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 20px">Coach d'anglais officiel — White Heart</div>
+<div style="color: #A9B1C1; font-size: 15px">Sessions de formation, leçons interactives (grammaire, prononciation, expression orale), animation de l'English Club.</div>
+</div>
+<div style="position: relative; padding: 0 0 32px 32px">
+<span style="position: absolute; left: -8px; top: 6px; width: 14px; height: 14px; border-radius: 50%; background: #0C1018; border: 2px solid #F5892E; box-sizing: border-box"></span>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #A9B1C1">Été · en ligne</div>
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 20px">Coach d'anglais — BET</div>
+<div style="color: #A9B1C1; font-size: 15px">Cours en ligne pour des élèves de 3e, Seconde, Première et Terminale, adaptés à leur niveau.</div>
+</div>
+<div style="position: relative; padding: 0 0 4px 32px">
+<span style="position: absolute; left: -8px; top: 6px; width: 14px; height: 14px; border-radius: 50%; background: #0C1018; border: 2px solid #F5892E; box-sizing: border-box"></span>
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #A9B1C1">Indépendant</div>
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 20px">Professeur particulier d'anglais</div>
+<div style="color: #A9B1C1; font-size: 15px">Cours individuels pour élèves du primaire et du secondaire, avec exercices pratiques, vidéos et supports interactifs.</div>
+</div>
+</div>
+</div>
+
+<div style="display: flex; flex-direction: column; gap: 24px">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px">Formation</h3>
+<div style="background: #121826; border: 1px solid #222B3D; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #F5892E">En cours</div>
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 20px">Master 1 Informatique</div>
+<div style="color: #A9B1C1; font-size: 15px">Université Félix Houphouët-Boigny (Université de Cocody)</div>
+</div>
+<div style="background: #121826; border: 1px solid #222B3D; border-radius: 16px; padding: 24px; display: flex; flex-direction: column; gap: 4px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #A9B1C1">Diplômé</div>
+<div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: 20px">Licence Informatique</div>
+<div style="color: #A9B1C1; font-size: 15px">Réseaux, Sécurité &amp; Télécommunications</div>
+</div>
+<h3 style="margin: 12px 0 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px">Langues</h3>
+<div style="display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; justify-content: space-between; font-size: 15px"><span>Français</span><span style="color: #A9B1C1">Courant</span></div>
+<div style="height: 6px; border-radius: 999px; background: #222B3D"><div style="width: 100%; height: 6px; border-radius: 999px; background: #F5892E"></div></div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; justify-content: space-between; font-size: 15px"><span>Anglais</span><span style="color: #A9B1C1">B2+</span></div>
+<div style="height: 6px; border-radius: 999px; background: #222B3D"><div style="width: 80%; height: 6px; border-radius: 999px; background: #F5892E"></div></div>
+</div>
+</div>
+<h3 style="margin: 12px 0 0; font-family: 'Bricolage Grotesque', sans-serif; font-size: 22px">Centres d'intérêt</h3>
+<div style="display: flex; flex-wrap: wrap; gap: 8px">
+<span style="font-size: 14px; padding: 6px 12px; border-radius: 999px; background: #121826; border: 1px solid #222B3D; color: #C9CFDA">EdTech</span>
+<span style="font-size: 14px; padding: 6px 12px; border-radius: 999px; background: #121826; border: 1px solid #222B3D; color: #C9CFDA">Cybersécurité</span>
+<span style="font-size: 14px; padding: 6px 12px; border-radius: 999px; background: #121826; border: 1px solid #222B3D; color: #C9CFDA">Télécoms</span>
+<span style="font-size: 14px; padding: 6px 12px; border-radius: 999px; background: #121826; border: 1px solid #222B3D; color: #C9CFDA">Génie logiciel</span>
+<span style="font-size: 14px; padding: 6px 12px; border-radius: 999px; background: #121826; border: 1px solid #222B3D; color: #C9CFDA">Enseignement de l'anglais</span>
+<span style="font-size: 14px; padding: 6px 12px; border-radius: 999px; background: #121826; border: 1px solid #222B3D; color: #C9CFDA">Entrepreneuriat</span>
+<span style="font-size: 14px; padding: 6px 12px; border-radius: 999px; background: #121826; border: 1px solid #222B3D; color: #C9CFDA">Prise de parole en public</span>
+</div>
+</div>
+
+</div>
+</div>
+</section>
+
+<section id="vision" style="border-top: 1px solid #1E2635">
+<div style="max-width: 1120px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 24px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #F5892E">05 — Vision</div>
+<p style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: clamp(28px, 4vw, 46px); line-height: 1.2; letter-spacing: -0.02em; max-width: 960px">« Contribuer à des solutions innovantes qui <span style="color: #F5892E">rapprochent la technologie et l'éducation</span>. »</p>
+<p style="margin: 0; color: #A9B1C1; max-width: 720px">Construire des plateformes numériques, créer des ressources pédagogiques et aider chacun à acquérir les compétences techniques et de communication nécessaires pour réussir dans un monde connecté.</p>
+</div>
+</section>
+
+<section id="contact" style="border-top: 1px solid #1E2635">
+<div style="max-width: 1120px; margin: 0 auto; padding: 96px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 56px">
+<div style="display: flex; flex-direction: column; gap: 20px">
+<div style="font-family: 'JetBrains Mono', monospace; font-size: 14px; color: #F5892E">06 — Contact</div>
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 700; font-size: clamp(32px, 4vw, 44px); line-height: 1.1; letter-spacing: -0.02em">Travaillons ensemble.</h2>
+<p style="margin: 0; color: #A9B1C1">Un projet EdTech, un partenariat, un poste ou des cours d'anglais ? Écrivez-moi, je réponds rapidement.</p>
+<div style="display: flex; flex-direction: column; gap: 12px; padding-top: 8px">
+<a href="mailto:[TON EMAIL]" style="text-decoration: none; color: #E8EAED; display: flex; align-items: center; gap: 12px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #7F889B; width: 84px">Email</span>[TON EMAIL]</a>
+<a href="[LIEN LINKEDIN]" style="text-decoration: none; color: #E8EAED; display: flex; align-items: center; gap: 12px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #7F889B; width: 84px">LinkedIn</span>[TON PROFIL]</a>
+<a href="[LIEN GITHUB]" style="text-decoration: none; color: #E8EAED; display: flex; align-items: center; gap: 12px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #7F889B; width: 84px">GitHub</span>[TON PROFIL]</a>
+<a href="https://educonnect-ci.org" style="text-decoration: none; color: #E8EAED; display: flex; align-items: center; gap: 12px"><span style="font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #7F889B; width: 84px">Site</span>educonnect-ci.org</a>
+</div>
+</div>
+<form style="background: #121826; border: 1px solid #222B3D; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 18px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<label for="nom" style="font-size: 14px; font-weight: 500; color: #C9CFDA">Nom</label>
+<input id="nom" type="text" placeholder="Votre nom" style="font: inherit; font-size: 16px; color: #E8EAED; background: #0C1018; border: 1px solid #2C364A; border-radius: 10px; padding: 12px 14px">
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<label for="email" style="font-size: 14px; font-weight: 500; color: #C9CFDA">Email</label>
+<input id="email" type="email" placeholder="vous@exemple.com" style="font: inherit; font-size: 16px; color: #E8EAED; background: #0C1018; border: 1px solid #2C364A; border-radius: 10px; padding: 12px 14px">
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<label for="message" style="font-size: 14px; font-weight: 500; color: #C9CFDA">Message</label>
+<textarea id="message" rows="5" placeholder="Parlez-moi de votre projet…" style="font: inherit; font-size: 16px; color: #E8EAED; background: #0C1018; border: 1px solid #2C364A; border-radius: 10px; padding: 12px 14px; resize: vertical"></textarea>
+</div>
+<button type="button" style="font: inherit; font-weight: 600; font-size: 16px; color: #0C1018; background: #F5892E; border: 0; border-radius: 999px; padding: 14px 24px; cursor: pointer">Envoyer le message</button>
+</form>
+</div>
+</section>
+
+<footer style="border-top: 1px solid #1E2635">
+<div style="max-width: 1120px; margin: 0 auto; padding: 32px 24px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; font-size: 14px; color: #7F889B">
+<span>© 2026 Michaël Koffi · Abidjan, Côte d'Ivoire</span>
+<span style="font-family: 'JetBrains Mono', monospace">Fait avec TypeScript &amp; Tailwind</span>
+</div>
+</footer>
+
+</div>
+</body>
+</html>
