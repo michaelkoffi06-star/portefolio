@@ -1,0 +1,26 @@
+---
+import { profil, reperes } from '../data/profil';
+import TitreSection from './TitreSection.astro';
+---
+
+<section id="apropos" class="border-t border-line">
+  <div class="mx-auto grid max-w-page gap-14 px-6 py-24 md:grid-cols-2">
+    <div class="flex flex-col gap-5">
+      <TitreSection
+        etiquette="01 — À propos"
+        titre="À la croisée de la technologie, de l'éducation et de l'entrepreneuriat."
+      />
+      {profil.aPropos.map((paragraphe) => <p class="text-muted">{paragraphe}</p>)}
+    </div>
+    <ul class="grid content-center gap-4 sm:grid-cols-2">
+      {
+        reperes.map((repere) => (
+          <li class="rounded-card border border-line-card bg-surface p-[22px]">
+            <p class="font-display text-xl leading-tight font-bold">{repere.titre}</p>
+            <p class="mt-1 text-[15px] text-muted">{repere.detail}</p>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>

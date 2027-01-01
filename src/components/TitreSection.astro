@@ -1,0 +1,13 @@
+---
+interface Props {
+  etiquette: string;
+  titre: string;
+}
+
+const { etiquette, titre } = Astro.props;
+---
+
+<div class="flex flex-col gap-3.5">
+  <p class="font-mono text-sm text-accent">{etiquette}</p>
+  <h2 class="text-h2 leading-[1.1] text-balance">{titre}</h2>
+</div>

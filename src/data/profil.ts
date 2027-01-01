@@ -16,6 +16,12 @@ export const profil = {
   accroche: 'Informatique · Coaching en anglais · EdTech · Entrepreneuriat',
   presentation:
     "Informaticien de formation, coach d'anglais et créateur d'EduConnect (EdCo), je crée des solutions numériques qui rapprochent la technologie et l'éducation.",
+  /** Texte affiché par Google et dans les aperçus de partage. */
+  seo: {
+    titre: 'Michaël Koffi — Réseaux, développement web et EdTech',
+    description:
+      "Portfolio de Michaël Koffi, à Abidjan : réseaux et sécurité, développement web, coaching en anglais, et création de la plateforme éducative EduConnect.",
+  },
   aPropos: [
     "Formé à l'Université Félix Houphouët-Boigny en réseaux, sécurité et télécommunications, j'aime utiliser la technologie pour résoudre des problèmes concrets.",
     "J'enseigne aussi l'anglais à des enfants, des adolescents et des élèves du secondaire, en ligne comme en présentiel. Et j'ai créé et développé EduConnect (EdCo), qui met en relation élèves, parents et répétiteurs qualifiés.",

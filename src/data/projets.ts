@@ -17,6 +17,14 @@ export interface ProjetClasse extends Projet {
   categorie: Categorie;
 }
 
+/** Ordre d'affichage des catégories sur la page. */
+export const categories: Categorie[] = [
+  'Réseaux & systèmes',
+  'Internet des objets',
+  'Développement',
+  'Pédagogie',
+];
+
 export const projetPhare: Projet = {
   titre: 'EduConnect (EdCo)',
   type: 'Projet phare · En ligne',
@@ -82,7 +90,7 @@ export const projets: ProjetClasse[] = [
   {
     categorie: 'Internet des objets',
     titre: 'Système IoT avec ESP32',
-    type: 'Projet pratique',
+    type: 'Projet pratique · en binôme',
     description:
       "Communication entre objets connectés avec un ESP32 simulé et le protocole MQTT.",
     points: [
@@ -123,6 +131,19 @@ export const projets: ProjetClasse[] = [
     ],
     technologies: ['Python', 'Flask', 'SQLite'],
     lien: 'https://github.com/michaelkoffi06-star/inscription_formation',
+  },
+  {
+    categorie: 'Développement',
+    titre: 'FormaPro',
+    type: 'Développement web',
+    description:
+      'Application web de gestion des formations professionnelles en entreprise.',
+    points: [
+      'Catalogue, demandes de formation et suivi des inscriptions',
+      'Espace responsable pour valider, planifier et évaluer',
+    ],
+    technologies: ['Java', 'Spring Boot', 'MariaDB'],
+    lien: 'https://github.com/michaelkoffi06-star/formation-app',
   },
   {
     categorie: 'Développement',

@@ -1,0 +1,18 @@
+---
+interface Props {
+  points: string[];
+}
+
+const { points } = Astro.props;
+---
+
+<ul class="flex flex-col gap-2 text-[15px] text-soft">
+  {
+    points.map((point) => (
+      <li class="flex gap-2.5">
+        <span class="text-accent" aria-hidden="true">→</span>
+        <span>{point}</span>
+      </li>
+    ))
+  }
+</ul>

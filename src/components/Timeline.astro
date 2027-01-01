@@ -1,0 +1,84 @@
+---
+import { experiences, formations, interets, langues } from '../data/parcours';
+import TitreSection from './TitreSection.astro';
+---
+
+<section id="parcours" class="border-t border-line">
+  <div class="mx-auto flex max-w-page flex-col gap-10 px-6 py-24">
+    <TitreSection etiquette="04 — Parcours" titre="Expérience & formation." />
+    <div class="grid items-start gap-14 md:grid-cols-2">
+      <div class="flex flex-col gap-6">
+        <h3 class="text-[22px]">Expérience</h3>
+        <ol class="ml-2 flex flex-col gap-8 border-l-2 border-line-card">
+          {
+            experiences.map((experience) => (
+              <li class="relative pl-8">
+                <span
+                  aria-hidden="true"
+                  class:list={[
+                    'absolute top-1.5 -left-2 size-3.5 rounded-full border-2 border-accent',
+                    experience.enCours ? 'bg-accent' : 'bg-bg',
+                  ]}
+                />
+                <p
+                  class:list={[
+                    'font-mono text-[13px]',
+                    experience.enCours ? 'text-accent' : 'text-muted',
+                  ]}
+                >
+                  {experience.periode}
+                </p>
+                <h4 class="mt-1 font-display text-xl leading-snug font-bold">
+                  {experience.poste}
+                  {experience.organisation && ` — ${experience.organisation}`}
+                </h4>
+                <p class="mt-1 text-[15px] text-muted">{experience.description}</p>
+              </li>
+            ))
+          }
+        </ol>
+      </div>
+
+      <div class="flex flex-col gap-6">
+        <h3 class="text-[22px]">Formation</h3>
+        {
+          formations.map((formation) => (
+            <div class="rounded-2xl border border-line-card bg-surface p-6">
+              <p class="font-mono text-[13px] text-accent">{formation.periode}</p>
+              <h4 class="mt-1 font-display text-xl font-bold">{formation.titre}</h4>
+              <p class="mt-1 text-[15px] text-muted">{formation.detail}</p>
+            </div>
+          ))
+        }
+
+        <h3 class="mt-3 text-[22px]">Langues</h3>
+        <ul class="flex flex-col gap-3.5">
+          {
+            langues.map((langue) => (
+              <li class="flex flex-col gap-2">
+                <div class="flex justify-between text-[15px]">
+                  <span>{langue.nom}</span>
+                  <span class="text-muted">{langue.niveau}</span>
+                </div>
+                <div class="h-1.5 rounded-full bg-line-card" aria-hidden="true">
+                  <div class="h-full rounded-full bg-accent" style={`width: ${langue.pourcentage}%`} />
+                </div>
+              </li>
+            ))
+          }
+        </ul>
+
+        <h3 class="mt-3 text-[22px]">Centres d'intérêt</h3>
+        <ul class="flex flex-wrap gap-2">
+          {
+            interets.map((interet) => (
+              <li class="rounded-full border border-line-card bg-surface px-3 py-1.5 text-sm text-soft">
+                {interet}
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

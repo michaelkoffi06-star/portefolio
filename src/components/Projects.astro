@@ -1,0 +1,86 @@
+---
+import { Image } from 'astro:assets';
+import capture from '../assets/educonnect.png';
+import { categories, projetPhare, projets } from '../data/projets';
+import ListePoints from './ListePoints.astro';
+import Puce from './Puce.astro';
+import TitreSection from './TitreSection.astro';
+---
+
+<section id="projets" class="border-t border-line">
+  <div class="mx-auto flex max-w-page flex-col gap-14 px-6 py-24">
+    <TitreSection etiquette="03 — Projets" titre="Ce que je construis." />
+
+    <article class="grid overflow-hidden rounded-feature border border-line-card bg-surface lg:grid-cols-2">
+      <div class="flex flex-col items-start gap-[18px] p-7 sm:p-10">
+        <p class="rounded-full bg-accent-soft px-3 py-1.5 font-mono text-xs tracking-[0.08em] text-accent uppercase">
+          {projetPhare.type}
+        </p>
+        <h3 class="text-[34px] leading-tight font-extrabold">{projetPhare.titre}</h3>
+        <p class="text-muted">{projetPhare.description}</p>
+        <ListePoints points={projetPhare.points} />
+        <ul class="flex flex-wrap gap-2">
+          {projetPhare.technologies.map((techno) => <Puce>{techno}</Puce>)}
+        </ul>
+        <a href={projetPhare.lien} class="py-2.5 font-semibold text-accent hover:underline">
+          Voir le site <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+      <div class="flex items-center border-t border-line-card bg-surface-2 p-6 sm:p-10 lg:border-t-0 lg:border-l">
+        <div class="w-full overflow-hidden rounded-xl border border-line-strong bg-surface-3">
+          <div class="flex items-center gap-1.5 border-b border-line-strong px-3.5 py-2.5" aria-hidden="true">
+            <span class="size-[9px] rounded-full bg-[#3a4458]"></span>
+            <span class="size-[9px] rounded-full bg-[#3a4458]"></span>
+            <span class="size-[9px] rounded-full bg-[#3a4458]"></span>
+            <span class="ml-2 font-mono text-xs text-subtle">educonnect-ci.org</span>
+          </div>
+          <Image
+            src={capture}
+            alt="Page d'accueil d'EduConnect : « Le bon tuteur, au bon moment. »"
+            widths={[480, 800, 1040]}
+            sizes="(min-width: 1024px) 480px, 100vw"
+            class="block h-auto w-full"
+          />
+        </div>
+      </div>
+    </article>
+
+    {
+      categories.map((categorie) => (
+        <div class="grid gap-5 border-t border-line pt-10 lg:grid-cols-[200px_1fr] lg:gap-10">
+          <h3 class="text-[22px] leading-tight">{categorie}</h3>
+          <div class="grid gap-5 sm:grid-cols-2">
+            {projets
+              .filter((projet) => projet.categorie === categorie)
+              .map((projet) => (
+                <article class="flex flex-col items-start gap-3.5 rounded-panel border border-line-card bg-surface p-7 sm:last:odd:col-span-2">
+                  <p class="font-mono text-xs tracking-[0.08em] text-accent uppercase">{projet.type}</p>
+                  <h4 class="font-display text-2xl leading-tight font-bold tracking-[-0.02em]">
+                    {projet.titre}
+                  </h4>
+                  <p class="text-[15px] text-muted">{projet.description}</p>
+                  <ListePoints points={projet.points} />
+                  {projet.technologies.length > 0 && (
+                    <ul class="flex flex-wrap gap-2">
+                      {projet.technologies.map((techno) => (
+                        <Puce>{techno}</Puce>
+                      ))}
+                    </ul>
+                  )}
+                  {projet.lien && (
+                    <a
+                      href={projet.lien}
+                      aria-label={`Voir le code de ${projet.titre} sur GitHub`}
+                      class="mt-auto py-2 text-[15px] font-semibold text-accent hover:underline"
+                    >
+                      Voir le code <span aria-hidden="true">↗</span>
+                    </a>
+                  )}
+                </article>
+              ))}
+          </div>
+        </div>
+      ))
+    }
+  </div>
+</section>

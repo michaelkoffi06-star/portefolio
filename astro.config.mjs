@@ -1,10 +1,24 @@
 // @ts-check
-import { defineConfig, fontProviders } from 'astro/config';
+import { defineConfig, envField, fontProviders } from 'astro/config';
 
 import tailwindcss from '@tailwindcss/vite';
+import sitemap from '@astrojs/sitemap';
+import vercel from '@astrojs/vercel';
 
 // https://astro.build/config
 export default defineConfig({
+  // Adresse publique : sert aux liens complets (sitemap, aperçus de partage).
+  site: 'https://kmichael.educonnect-ci.org',
+  integrations: [sitemap()],
+  // Les pages restent statiques ; Vercel exécute seulement /api/contact.
+  adapter: vercel(),
+  // Variables secrètes : lues par le serveur, jamais envoyées au navigateur.
+  env: {
+    schema: {
+      RESEND_API_KEY: envField.string({ context: 'server', access: 'secret' }),
+      CONTACT_TO_EMAIL: envField.string({ context: 'server', access: 'secret' }),
+    },
+  },
   // Astro télécharge ces polices et les sert depuis ton site :
   // le navigateur du visiteur ne contacte pas Google.
   fonts: [

@@ -1,0 +1,104 @@
+---
+import { liens } from '../data/profil';
+import TitreSection from './TitreSection.astro';
+
+const liensActifs = liens.filter((lien) => lien.url !== null);
+const champ =
+  'w-full rounded-[10px] border border-line-strong bg-bg px-3.5 py-3 text-base text-text placeholder:text-subtle';
+---
+
+<section id="contact" class="border-t border-line">
+  <div class="mx-auto grid max-w-page gap-14 px-6 py-24 md:grid-cols-2">
+    <div class="flex flex-col gap-5">
+      <TitreSection etiquette="06 — Contact" titre="Travaillons ensemble." />
+      <p class="text-muted">
+        Un projet EdTech, un partenariat, un poste ou des cours d'anglais&nbsp;? Écrivez-moi, je réponds
+        rapidement.
+      </p>
+      <ul class="flex flex-col gap-1 pt-2">
+        {
+          liensActifs.map((lien) => (
+            <li>
+              <a href={lien.url} class="flex items-center gap-3 py-1.5 transition-colors hover:text-accent">
+                <span class="w-[84px] shrink-0 font-mono text-[13px] text-subtle">{lien.label}</span>
+                <span class="min-w-0 break-words">{lien.texte}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+
+    <form
+      id="formulaire-contact"
+      action="/api/contact"
+      method="post"
+      class="flex flex-col gap-[18px] rounded-[20px] border border-line-card bg-surface p-6 sm:p-8"
+    >
+      <div class="flex flex-col gap-2">
+        <label for="nom" class="text-sm font-medium text-soft">Nom</label>
+        <input id="nom" name="nom" type="text" autocomplete="name" placeholder="Votre nom" required maxlength="100" class={champ} />
+      </div>
+      <div class="flex flex-col gap-2">
+        <label for="email" class="text-sm font-medium text-soft">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="vous@exemple.com" required maxlength="200" class={champ} />
+      </div>
+      <div class="flex flex-col gap-2">
+        <label for="message" class="text-sm font-medium text-soft">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Parlez-moi de votre projet…" required maxlength="5000" class={`${champ} resize-y`}></textarea>
+      </div>
+      <!-- Piège à robots : invisible pour les humains, il doit rester vide -->
+      <div class="absolute -left-[9999px]" aria-hidden="true">
+        <label for="site_web">Ne pas remplir</label>
+        <input id="site_web" name="site_web" type="text" tabindex="-1" autocomplete="off" />
+      </div>
+      <button
+        type="submit"
+        class="cursor-pointer rounded-full bg-accent px-6 py-3.5 font-semibold text-bg transition-opacity hover:opacity-90 disabled:cursor-wait disabled:opacity-60"
+      >
+        Envoyer le message
+      </button>
+      <!-- role="status" : les lecteurs d'écran annoncent le résultat -->
+      <p
+        id="statut-contact"
+        role="status"
+        class="text-[15px] empty:hidden data-[etat=erreur]:text-[#ff9b9b] data-[etat=succes]:text-code-string"
+      ></p>
+    </form>
+  </div>
+</section>
+
+<script>
+  const formulaire = document.querySelector<HTMLFormElement>('#formulaire-contact');
+  const bouton = formulaire?.querySelector<HTMLButtonElement>('button[type="submit"]');
+  const statut = document.querySelector<HTMLParagraphElement>('#statut-contact');
+
+  if (formulaire && bouton && statut) {
+    const afficher = (etat: 'succes' | 'erreur', message: string) => {
+      statut.dataset.etat = etat;
+      statut.textContent = message;
+    };
+
+    formulaire.addEventListener('submit', async (evenement) => {
+      // Empêche le rechargement de la page : on envoie nous-mêmes les données
+      evenement.preventDefault();
+
+      const donnees = new FormData(formulaire);
+      bouton.disabled = true;
+      bouton.textContent = 'Envoi en cours…';
+      statut.textContent = '';
+
+      try {
+        const reponse = await fetch(formulaire.action, { method: 'POST', body: donnees });
+        const { message } = (await reponse.json()) as { message: string };
+        afficher(reponse.ok ? 'succes' : 'erreur', message);
+        if (reponse.ok) formulaire.reset();
+      } catch {
+        afficher('erreur', "L'envoi a échoué. Vérifiez votre connexion ou écrivez-moi par email.");
+      } finally {
+        bouton.disabled = false;
+        bouton.textContent = 'Envoyer le message';
+      }
+    });
+  }
+</script>

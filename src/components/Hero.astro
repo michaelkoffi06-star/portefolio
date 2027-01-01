@@ -1,0 +1,51 @@
+---
+import { profil } from '../data/profil';
+
+const [avant, apres] = profil.presentation.split('EduConnect (EdCo)');
+---
+
+<section
+  id="accueil"
+  class="mx-auto grid max-w-page items-center gap-14 px-6 pt-16 pb-24 md:pt-28 lg:grid-cols-2"
+>
+  <div class="flex flex-col gap-6">
+    <p class="font-mono text-sm text-accent">// {profil.lieu}</p>
+    <h1 class="text-h1 leading-none font-extrabold tracking-[-0.03em]">{profil.nom}</h1>
+    <p class="text-[clamp(19px,2.1vw,23px)] leading-[1.45] text-soft">{profil.accroche}</p>
+    <p class="max-w-[540px] text-muted">
+      {avant}<strong class="font-semibold text-white">EduConnect (EdCo)</strong>{apres}
+    </p>
+    <div class="flex flex-wrap gap-3.5 pt-2">
+      <a
+        href="#projets"
+        class="rounded-full border border-accent bg-accent px-6 py-3 font-semibold text-bg transition-opacity hover:opacity-90"
+      >
+        Voir mes projets
+      </a>
+      <a
+        href="#contact"
+        class="rounded-full border border-[#364055] px-6 py-3 font-semibold transition-colors hover:border-accent"
+      >
+        Me contacter
+      </a>
+    </div>
+  </div>
+
+  <div class="min-w-0 overflow-hidden rounded-panel border border-line-card bg-surface shadow-[0_30px_80px_rgb(0_0_0/0.45)]">
+    <div class="flex items-center gap-2 border-b border-line-card px-[18px] py-3.5" aria-hidden="true">
+      <span class="size-[11px] rounded-full bg-[#3a4458]"></span>
+      <span class="size-[11px] rounded-full bg-[#3a4458]"></span>
+      <span class="size-[11px] rounded-full bg-[#3a4458]"></span>
+      <span class="ml-2.5 font-mono text-[13px] text-subtle">michael.ts</span>
+    </div>
+    <!-- La balise pre conserve les retours à la ligne : ne pas la réindenter -->
+    <pre
+      class="px-6 pt-6 pb-7 font-mono text-[13px] leading-[1.85] whitespace-pre-wrap text-soft sm:text-[15px] lg:text-[13px] [&_b]:font-normal [&_b]:text-code-string [&_i]:text-code-key [&_i]:not-italic"><i>const</i> michael = &#123;
+  rôles: [<b>"Créateur"</b>, <b>"Développeur"</b>, <b>"Coach d'anglais"</b>],
+  stack: [<b>"TypeScript"</b>, <b>"Python"</b>, <b>"Tailwind"</b>, <b>"Docker"</b>],
+  études: <b>"Licence Informatique — UFHB"</b>,
+  langues: &#123; français: <b>"courant"</b>, anglais: <b>"B2"</b> &#125;,
+  mission: <b>"Innovation for Academic Success"</b>,
+&#125;;</pre>
+  </div>
+</section>

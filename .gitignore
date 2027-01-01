@@ -24,3 +24,6 @@ pnpm-debug.log*
 .idea/
 CLAUDE.md
 maquette-modele-A.html
+
+# Vercel
+.vercel/

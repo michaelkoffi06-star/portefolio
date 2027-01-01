@@ -1,0 +1,83 @@
+---
+const liens = [
+  { texte: 'À propos', ancre: '#apropos' },
+  { texte: 'Compétences', ancre: '#competences' },
+  { texte: 'Projets', ancre: '#projets' },
+  { texte: 'Parcours', ancre: '#parcours' },
+];
+---
+
+<header class="sticky top-0 z-10 border-b border-line bg-bg/90 backdrop-blur-[10px]">
+  <nav
+    aria-label="Navigation principale"
+    class="mx-auto flex min-h-[72px] max-w-page items-center justify-between gap-4 px-6"
+  >
+    <a href="#accueil" aria-label="MK, retour à l'accueil" class="font-display text-2xl font-extrabold">
+      MK<span class="text-accent">.</span>
+    </a>
+
+    <div class="flex items-center gap-4 md:gap-7">
+      <ul class="hidden items-center gap-7 md:flex">
+        {
+          liens.map((lien) => (
+            <li>
+              <a href={lien.ancre} class="text-[15px] text-muted transition-colors hover:text-text">
+                {lien.texte}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+
+      <a
+        href="#contact"
+        class="rounded-full bg-accent px-[18px] py-2.5 text-[15px] font-semibold text-bg transition-opacity hover:opacity-90"
+      >
+        Me contacter
+      </a>
+
+      <!-- Menu mobile : <details> s'ouvre et se ferme sans JavaScript -->
+      <details id="menu-mobile" class="group relative md:hidden">
+        <summary
+          aria-label="Menu"
+          class="flex size-11 cursor-pointer list-none items-center justify-center rounded-full border border-line-strong [&::-webkit-details-marker]:hidden"
+        >
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path class="group-open:hidden" d="M4 7h16M4 12h16M4 17h16"></path>
+            <path class="hidden group-open:inline" d="M6 6l12 12M18 6L6 18"></path>
+          </svg>
+        </summary>
+        <ul class="absolute top-14 right-0 w-52 rounded-card border border-line-card bg-surface p-2 shadow-2xl">
+          {
+            liens.map((lien) => (
+              <li>
+                <a href={lien.ancre} class="block rounded-lg px-4 py-3 text-soft hover:bg-surface-3">
+                  {lien.texte}
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </details>
+    </div>
+  </nav>
+</header>
+
+<script>
+  // Referme le menu mobile après un clic sur un lien
+  const menu = document.querySelector<HTMLDetailsElement>('#menu-mobile');
+  menu?.querySelectorAll('a').forEach((lien) => {
+    lien.addEventListener('click', () => {
+      menu.open = false;
+    });
+  });
+</script>

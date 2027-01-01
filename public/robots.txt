@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://kmichael.educonnect-ci.org/sitemap-index.xml

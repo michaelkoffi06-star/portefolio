@@ -1,5 +1,6 @@
 ---
 import { Font } from 'astro:assets';
+import { liens, profil } from '../data/profil';
 import '../styles/global.css';
 
 interface Props {
@@ -8,6 +9,33 @@ interface Props {
 }
 
 const { title, description } = Astro.props;
+
+// Adresses complètes, construites à partir de « site » dans astro.config.mjs
+const adresse = new URL(Astro.url.pathname, Astro.site).href;
+const imagePartage = new URL('/partage.png', Astro.site).href;
+
+// Données structurées : elles expliquent à Google que la page présente une personne
+const donneesStructurees = {
+  '@context': 'https://schema.org',
+  '@type': 'Person',
+  name: profil.nom,
+  url: adresse,
+  description,
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: 'Abidjan',
+    addressCountry: 'CI',
+  },
+  alumniOf: {
+    '@type': 'CollegeOrUniversity',
+    name: 'Université Félix Houphouët-Boigny',
+  },
+  knowsLanguage: ['fr', 'en'],
+  // LinkedIn s'ajoutera tout seul quand son lien sera rempli dans profil.ts
+  sameAs: liens
+    .filter((lien) => lien.label === 'GitHub' || lien.label === 'LinkedIn')
+    .flatMap((lien) => lien.url ?? []),
+};
 ---
 
 <!doctype html>
@@ -15,12 +43,35 @@ const { title, description } = Astro.props;
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
     <meta name="description" content={description} />
+    <link rel="canonical" href={adresse} />
+    <link rel="sitemap" href="/sitemap-index.xml" />
+
+    <!-- Icônes -->
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#0c1018" />
+
+    <!-- Aperçu de partage : WhatsApp, LinkedIn, Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_FR" />
+    <meta property="og:site_name" content={profil.nom} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={adresse} />
+    <meta property="og:image" content={imagePartage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={`${profil.nom}, ${profil.accroche}`} />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <script type="application/ld+json" is:inline set:html={JSON.stringify(donneesStructurees)} />
+
     <Font cssVariable="--police-titre" preload />
     <Font cssVariable="--police-texte" preload />
     <Font cssVariable="--police-code" />
-    <title>{title}</title>
   </head>
   <body>
     <slot />
